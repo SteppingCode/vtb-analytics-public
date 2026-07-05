@@ -1,0 +1,11 @@
+**/.idea/
+vtb-django/.venv
+vtb-django/data
+vtb-react/node_modules
+**/db.sqlite3
+/vtb-django/vtb_analytics/clients_data.csv
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.pyc
