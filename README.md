@@ -2,6 +2,10 @@
 
 [![License](https://img.shields.io/badge/license-AGPL%20v3-blue)](LICENSE) [![Python](https://img.shields.io/badge/python-3.11-brightgreen)](https://www.python.org/) [![Django](https://img.shields.io/badge/django-5.2.8-green)](https://www.djangoproject.com/) [![React](https://img.shields.io/badge/react-18.3.1-blue)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/vite-6.3.5-cyan)](https://vitejs.dev/) [![WeasyPrint](https://img.shields.io/badge/WeasyPrint-required-orange)](https://weasyprint.org/)
 
+![Screenshot](./screenshot.png)
+
+---
+
 Полноценный аналитический проект для визуализации корпоративных данных в формате веб-панели. Проект включает:
 
 - `vtb-django` — Django REST API и сервер аналитики
